@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/margin_screen">
+
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/switch_dark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/touch_min"
+        android:text="@string/settings_dark"
+        android:textSize="@dimen/text_body" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_screen"
+        android:text="@string/settings_sort"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rg_sort"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rb_urgence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/touch_min"
+            android:text="@string/sort_urgence"
+            android:textSize="@dimen/text_body" />
+
+        <RadioButton
+            android:id="@+id/rb_titre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/touch_min"
+            android:text="@string/sort_titre"
+            android:textSize="@dimen/text_body" />
+    </RadioGroup>
+</LinearLayout>
