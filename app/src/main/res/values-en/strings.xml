@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Échéance</string>
+    <string name="splash_tagline">Never miss a deadline again</string>
+    <string name="cd_logo">Échéance logo</string>
+
+    <!-- Screen titles -->
+    <string name="title_matieres">My subjects</string>
+    <string name="title_matiere_new">New subject</string>
+    <string name="title_matiere_edit">Edit subject</string>
+    <string name="title_devoir_new">New assignment</string>
+    <string name="title_devoir_edit">Edit assignment</string>
+    <string name="title_urgences">Urgent</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Buttons -->
+    <string name="btn_add_matiere">+ Subject</string>
+    <string name="btn_urgences">Urgent</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_add_devoir">+ Assignment</string>
+    <string name="btn_edit_matiere">Edit subject</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_calendar">Calendar</string>
+    <string name="btn_share">Share</string>
+
+    <!-- Fields -->
+    <string name="hint_matiere_nom">Subject name</string>
+    <string name="hint_matiere_enseignant">Teacher</string>
+    <string name="hint_devoir_titre">Title</string>
+    <string name="hint_devoir_description">Description</string>
+    <string name="hint_devoir_date">Due date</string>
+    <string name="hint_devoir_duree">Estimated time (hours)</string>
+    <string name="hint_search">Search an assignment</string>
+    <string name="check_termine">Done</string>
+    <string name="date_picker_title">Choose the due date</string>
+
+    <!-- Empty states -->
+    <string name="empty_matieres">No subjects yet. Add one.</string>
+    <string name="empty_devoirs">No assignments in this subject.</string>
+    <string name="empty_urgences">No assignments to show.</string>
+    <string name="empty_search">No assignment matches your search.</string>
+    <string name="matiere_no_teacher">Teacher not set</string>
+
+    <!-- Input errors -->
+    <string name="error_nom_requis">The name is required.</string>
+    <string name="error_titre_requis">The title is required.</string>
+    <string name="error_date_requise">The due date is required.</string>
+    <string name="error_duree">The time must be between %1$d and %2$d hours.</string>
+
+    <!-- Confirmations -->
+    <string name="dialog_delete_matiere_title">Delete this subject?</string>
+    <string name="dialog_delete_matiere_msg">All its assignments will be deleted too. This cannot be undone.</string>
+    <string name="dialog_delete_devoir_title">Delete this assignment?</string>
+    <string name="dialog_delete_devoir_msg">This cannot be undone.</string>
+
+    <!-- Due dates (days remaining) -->
+    <string name="due_today">Today</string>
+    <string name="due_tomorrow">Tomorrow</string>
+    <string name="due_in_days">In %1$d days</string>
+    <plurals name="due_late">
+        <item quantity="one">%1$d day overdue</item>
+        <item quantity="other">%1$d days overdue</item>
+    </plurals>
+
+    <!-- Lists -->
+    <string name="devoir_meta">%1$s · %2$s · %3$d h</string>
+    <string name="devoir_meta_simple">%1$s · %2$d h</string>
+    <string name="charge_restante">Remaining workload: %1$d h</string>
+
+    <!-- Implicit intents -->
+    <string name="calendar_event_title">%1$s: %2$s</string>
+    <string name="share_text">Assignment for %1$s: “%2$s”, due on %3$s.</string>
+    <string name="share_chooser">Share the assignment</string>
+    <string name="msg_no_calendar">No calendar app is installed.</string>
+    <string name="msg_no_share">No sharing app is installed.</string>
+
+    <!-- Settings -->
+    <string name="settings_dark">Dark theme</string>
+    <string name="settings_sort">Sort by:</string>
+    <string name="sort_urgence">Urgency</string>
+    <string name="sort_titre">Title</string>
+</resources>
