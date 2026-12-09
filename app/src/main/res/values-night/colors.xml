@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème sombre : mêmes noms, autres valeurs -->
+    <color name="primary">#A8C7FF</color>
+    <color name="on_primary">#002F66</color>
+    <color name="primary_container">#00458F</color>
+    <color name="on_primary_container">#D8E6FF</color>
+    <color name="secondary">#BFC6DC</color>
+    <color name="on_secondary">#293041</color>
+    <color name="background">#121316</color>
+    <color name="surface">#1B1B1F</color>
+    <color name="on_surface">#E3E2E6</color>
+    <color name="error">#FFB4AB</color>
+    <color name="texte_secondaire">#B0B4BA</color>
+
+    <color name="urgence_retard">#FFB4AB</color>
+    <color name="urgence_proche">#FFB95C</color>
+    <color name="urgence_ok">#81C784</color>
+</resources>
